@@ -1,0 +1,13 @@
+{
+  "products": [
+    {"name": "紅茶", "price": 30},
+    {"name": "珍珠奶茶", "price": 50},
+    {"name": "四季春青茶", "price": 35}
+  ],
+  "order_fields": [
+    {"name": "姓名", "type": "text", "required": true},
+    {"name": "班級座號", "type": "text", "required": true},
+    {"name": "甜度", "type": "select", "options": ["正常", "半糖", "微糖", "無糖"]},
+    {"name": "冰塊", "type": "select", "options": ["正常", "少冰", "微冰", "去冰", "熱"]}
+  ]
+}
